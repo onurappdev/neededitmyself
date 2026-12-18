@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://neededitmyself.com/</loc>
-  </url>
+  <url><loc>https://neededitmyself.com/</loc></url>
+  <url><loc>https://neededitmyself.com/guides/</loc></url>
+  <url><loc>https://neededitmyself.com/tools/</loc></url>
+  <url><loc>https://neededitmyself.com/privacy/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/guides/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/guides/travel-capsule-wardrobe/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/guides/how-to-plan-travel-outfits/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/guides/how-to-pack-for-7-days-in-a-carry-on/</loc></url>
+  <url><loc>https://neededitmyself.com/packmylook/guides/what-to-pack-for-paris/</loc></url>
 </urlset>

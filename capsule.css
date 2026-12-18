@@ -1,0 +1,40 @@
+.capsule{background:#f0e9dd;border:1px solid var(--line);padding:clamp(16px,3vw,36px);font-size:16px;line-height:1.45}
+.capsule [hidden],.capsule[hidden],.capsule p:empty{display:none}
+.capsule-inputs,.pairings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.capsule-inputs{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:12px}
+.capsule-inputs label{grid-column:span 2;font-size:14px;font-weight:600}
+.capsule-inputs label:nth-child(n+4){grid-column:span 3}
+.capsule-inputs input{display:block;font:450 16px Instrument,Arial,sans-serif;background:var(--page);color:var(--ink);width:100%;min-width:0;padding:10px;margin-top:5px;border:1px solid #998777;border-radius:4px;min-height:46px}
+.capsule fieldset{padding:0;min-width:0;margin:26px 0 0;border:none}
+.capsule legend{font:400 clamp(26px,2.2vw,34px)/1.15 Book,Georgia,serif;margin-bottom:8px;padding:0}
+.capsule :is(.pairings,.pieces) label{display:flex;align-items:center;min-height:48px;gap:12px;cursor:pointer}
+.capsule input[type=checkbox]{width:19px;height:19px;flex-shrink:0;accent-color:var(--wine);margin:0;cursor:pointer}
+.pairings label{background:var(--page);border:1px solid var(--line);padding:11px;border-radius:4px}
+.pairings label.skipped{background:transparent;text-decoration:line-through}
+.capsule-list{border-top:1px solid var(--line);margin:26px 0 20px;padding-top:22px}
+.capsule-list h3{font-variant-numeric:lining-nums;margin-bottom:8px}
+.pieces label{border-bottom:1px solid var(--line)}
+.pieces small{margin-left:auto;color:var(--wine);white-space:nowrap;font-size:14px}
+.capsule .unused,.capsule .duplicate{margin-top:16px;font-weight:600;color:var(--wine)}
+.capsule button{font:600 16px Instrument,Arial,sans-serif;cursor:pointer;min-height:46px;padding:10px 20px;color:white;border:0;border-radius:30px;background:var(--ink)}
+.capsule button:hover{background:var(--wine)}
+.capsule button:disabled{opacity:.55;cursor:default}
+.capsule .tool-note{margin-top:14px}
+@media(max-width:600px){
+ .pairings{grid-template-columns:1fr;gap:6px}
+ .capsule-inputs label{grid-column:span 6;display:grid;grid-template-columns:68px 1fr;align-items:center}
+ .capsule-inputs label:nth-child(n+4){grid-column:span 6}
+ .capsule-inputs{row-gap:6px}
+ .capsule-inputs input{margin:0}
+}
+@media print{
+ .printing-capsule .story-hero,.printing-capsule .story-text>:not(#builder),.printing-capsule #builder>.edit-tag,
+ .capsule .instructions,.capsule-inputs,.capsule .duplicate,.capsule .unused,
+ .pairings label.skipped,.pairings input,.capsule legend{display:none!important}
+ .printing-capsule #builder,.capsule,.capsule fieldset,.capsule-list{margin:0;padding:0;background:white;border:none;color:black;font-size:11pt}
+ .printing-capsule #builder h2{font-size:20pt;margin:0 0 10pt}
+ .printing-capsule #builder h2:before{content:"PackMyLook · "}
+ .capsule-list h3{font-size:18pt}
+ .pairings{display:block;margin:0 0 16pt}
+ .capsule :is(.pieces,.pairings) label{break-inside:avoid;min-height:0;padding:5pt 0;border:none;border-bottom:1px solid #aaa;background:white}
+}

@@ -1,0 +1,9 @@
+/* Loaded only when scripts are off. Buttons that need a script give way to plain links. */
+.nim-header [data-open]{display:none!important}
+.nim-header a.nojs[hidden]{display:inline-flex!important}
+.packing-tool p.nojs[hidden]{display:block!important}
+/* Home page: the picker needs a script to switch apps. Without one, every app section shows in full instead. */
+.reel{display:none!important}
+section.product[hidden]{display:flex!important}
+/* Inside those sections, controls that only work with a script are left out: tabs, pop-ups and the calculator. */
+section.product button,section.product .options,section.product .calculator{display:none!important}

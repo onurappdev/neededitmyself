@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://nom.telemetrydeck.com; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Needed It Myself · Small iPhone apps for everyday life</title>
 <meta name="description" content="Independent iPhone apps for everyday routines: DogRoutine, CatRoutine, PackMyLook, RouteShelf and Currency Only. Made by one developer in Istanbul.">
 <link rel="canonical" href="https://neededitmyself.com/">
@@ -17,49 +17,56 @@
 <meta name="twitter:image" content="https://neededitmyself.com/assets/og-image.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="styles.css">
-</head><body class="hybrid">
+<link rel="stylesheet" href="site-nav.css?v=7f02a00aca3c">
+<script defer src="site-nav.js?v=61e5ee024688"></script>
+<noscript><link rel="stylesheet" href="nojs.css?v=2807a9033afe"></noscript>
+<link rel="stylesheet" href="legacy.css?v=b5eaa02a77d2">
+<script defer src="legacy.js?v=bcdd1d5e66c1"></script>
+<script defer src="measure.js?v=e622ad6861f9"></script>
+</head><body class="hybrid" id="home">
 <section id="cinema" class="modern">
-<header>
-  <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
-  <nav><button data-open="about">About</button><button data-open="support">Support</button></nav>
-</header>
-<main>
-<div class="film" aria-live="polite">
-<article hidden>
+<a class="nim-skip" href="#read">Skip to content</a><header class="nim-header" id="overview"><nav class="studio-links" aria-label="Needed It Myself"><a class="signature" href="./" aria-label="Needed It Myself home. Independent app studio. Maybe you need it too."><span class="studio-label">independent app studio</span></a>
+        <div class="nim-wide"><details class="nim-pop nim-apps"><summary>Apps<i aria-hidden="true"></i></summary>
+    <div class="nim-panel"><a class="nim-app" href="./#dogroutine"><img src="assets/icon-dogroutine.jpg" width="36" height="36" alt=""><span>DogRoutine<small>Dog care & health</small></span></a><a class="nim-app" href="./#catroutine"><img src="assets/icon-catroutine.jpg" width="36" height="36" alt=""><span>CatRoutine<small>Cat care & reminders</small></span></a><a class="nim-app" href="packmylook/"><img src="assets/icon-packmylook.jpg" width="36" height="36" alt=""><span>PackMyLook<small>Outfits & packing</small></span></a><a class="nim-app" href="./#routeshelf"><img src="assets/icon-routeshelf.jpg" width="36" height="36" alt=""><span>RouteShelf<small>Saved routes & stops</small></span></a><a class="nim-app" href="./#currency-only"><img src="assets/icon-currency-only.jpg" width="36" height="36" alt=""><span>Currency Only<small>Prices & card fees</small></span></a></div></details><a href="guides/">Guides</a><a href="tools/">Free Tools</a><button data-open="about">About</button><button data-open="support">Support</button><a class="nojs" hidden href="mailto:onur.appdev@gmail.com">Support</a><a class="nojs" hidden href="privacy/">Website privacy</a></div><details class="nim-pop nim-mobile"><summary>Menu<i aria-hidden="true"></i></summary>
+    <div class="nim-panel"><div class="nim-hubs"><a href="guides/">Guides</a><a href="tools/">Free Tools</a></div><strong>Apps</strong><a class="nim-app" href="./#dogroutine"><img src="assets/icon-dogroutine.jpg" width="36" height="36" alt=""><span>DogRoutine<small>Dog care & health</small></span></a><a class="nim-app" href="./#catroutine"><img src="assets/icon-catroutine.jpg" width="36" height="36" alt=""><span>CatRoutine<small>Cat care & reminders</small></span></a><a class="nim-app" href="packmylook/"><img src="assets/icon-packmylook.jpg" width="36" height="36" alt=""><span>PackMyLook<small>Outfits & packing</small></span></a><a class="nim-app" href="./#routeshelf"><img src="assets/icon-routeshelf.jpg" width="36" height="36" alt=""><span>RouteShelf<small>Saved routes & stops</small></span></a><a class="nim-app" href="./#currency-only"><img src="assets/icon-currency-only.jpg" width="36" height="36" alt=""><span>Currency Only<small>Prices & card fees</small></span></a><div class="nim-hubs"><button data-open="about">About</button><button data-open="support">Support</button><a class="nojs" hidden href="mailto:onur.appdev@gmail.com">Support</a><a class="nojs" hidden href="privacy/">Website privacy</a></div></div></details></nav></header>
+<main id="read" tabindex="-1">
+<div class="film" aria-live="off">
+<article hidden data-slug="dogroutine">
 <div class="pitch"><div class="overline"><img src="assets/icon-dogroutine.jpg" alt="">Dog care</div>
 <h2 class="page-title">DogRoutine</h2><p>Plan walks, track changes in your dog’s health and share a clear summary with your vet.</p>
 <a href="#dogroutine" class="pill">Explore DogRoutine</a></div>
 </article>
-<article hidden>
+<article hidden data-slug="catroutine">
 <div class="pitch"><div class="overline"><img src="assets/icon-catroutine.jpg" alt="">Cat care</div>
 <h2 class="page-title">CatRoutine</h2><p>Check the last meal, remember medication and keep a separate care routine for each cat.</p>
 <a href="#catroutine" class="pill">Explore CatRoutine</a></div>
 </article>
-<article>
+<article data-slug="packmylook">
 <div class="pitch"><div class="overline"><img src="assets/icon-packmylook.jpg" alt="">Outfit planner</div>
 <h1 class="page-title">PackMyLook</h1><p>Plan a look for every day of your trip. Turn the outfits you choose into one packing list.</p>
-<a href="#packmylook" class="pill">Explore PackMyLook</a></div>
+<a href="packmylook/" class="pill">Explore PackMyLook</a></div>
 </article>
-<article hidden>
+<article hidden data-slug="routeshelf">
 <div class="pitch"><div class="overline"><img src="assets/icon-routeshelf.jpg" alt="">Saved routes</div>
 <h2 class="page-title">RouteShelf</h2><p>Keep favorite addresses together, put stops in order and open your route in Apple Maps, Google Maps or Yandex Maps.</p>
 <a href="#routeshelf" class="pill">Explore RouteShelf</a></div>
 </article>
-<article hidden>
+<article hidden data-slug="currency-only">
 <div class="pitch"><div class="overline"><img src="assets/icon-currency-only.jpg" alt="">Currency converter</div>
 <h2 class="page-title">Currency Only</h2><p>Convert a price and include your card’s foreign transaction fee. Daily rates stay available offline.</p>
 <a href="#currency-only" class="pill">Explore Currency Only</a></div>
 </article>
 </div>
+<div class="nim-motion" hidden><span class="nim-position"></span><progress max="1" value="0" aria-hidden="true"></progress><button type="button" aria-label="Pause slideshow"><span aria-hidden="true"></span></button></div>
 <nav class="reel" aria-label="Choose an app">
-<button style="--picture:var(--photo-0)" aria-pressed="false"><i></i>DogRoutine</button>
-<button style="--picture:var(--photo-1)" aria-pressed="false"><i></i>CatRoutine</button>
-<button style="--picture:var(--photo-2)" aria-pressed="true"><i></i>PackMyLook</button>
-<button style="--picture:var(--photo-3)" aria-pressed="false"><i></i>RouteShelf</button>
-<button style="--picture:var(--photo-4)" aria-pressed="false"><i></i>Currency Only</button>
+<button aria-pressed="false"><i></i>DogRoutine</button>
+<button aria-pressed="false"><i></i>CatRoutine</button>
+<button aria-pressed="true"><i></i>PackMyLook</button>
+<button aria-pressed="false"><i></i>RouteShelf</button>
+<button aria-pressed="false"><i></i>Currency Only</button>
 </nav>
 </main></section>
-<section hidden id="dogroutine" class="product dogroutine" style="--picture:var(--photo-0)">
+<section hidden id="dogroutine" class="product dogroutine">
 
 <header>
   <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
@@ -70,7 +77,7 @@
       <div class="identity"><span class="icon"><img src="assets/icon-dogroutine.jpg" alt="" draggable="false"></span>DogRoutine</div>
       <h2 class="page-title">Time for<br><em>a walk?</em></h2>
       <p>Plan walks, track changes in your dog’s health and share a clear summary with your vet.</p>
-      <a class="pill" href="https://apps.apple.com/app/id6762520128">View on the App Store</a>
+      <a class="pill" data-store="dogroutine" data-place="home" href="https://apps.apple.com/app/apple-store/id6762520128?pt=128484787&amp;ct=web-dogroutine&amp;mt=8">View on the App Store</a>
     </section>
     <section class="demo" aria-label="Explore DogRoutine"><div aria-live="polite"><div class="panel" >
       <div class="portrait"></div>
@@ -87,11 +94,10 @@
     </div></div>
   <div class="options"><button aria-pressed="true">Walk</button><button aria-pressed="false">Weight</button><button aria-pressed="false">Vet visit</button></div></section>
   </main>
-  <footer><nav aria-label="More apps"><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="#packmylook"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/dogroutine-privacy/">Privacy policy</a></footer>
+  <footer><nav aria-label="More apps"><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="packmylook/"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/dogroutine-privacy/">Privacy policy</a></footer>
 
 </section>
-
-<section hidden id="catroutine" class="product catroutine" style="--picture:var(--photo-1)">
+<section hidden id="catroutine" class="product catroutine">
 
 <header>
   <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
@@ -102,7 +108,7 @@
       <div class="identity"><span class="icon"><img src="assets/icon-catroutine.jpg" alt="" draggable="false"></span>CatRoutine</div>
       <h2 class="page-title">Did I feed<br><em>the cat?</em></h2>
       <p>Check the last meal, remember medication and keep a separate care routine for each cat.</p>
-      <a class="pill" href="https://apps.apple.com/app/id6759871505">View on the App Store</a>
+      <a class="pill" data-store="catroutine" data-place="home" href="https://apps.apple.com/app/apple-store/id6759871505?pt=128484787&amp;ct=web-catroutine&amp;mt=8">View on the App Store</a>
     </section>
     <section class="demo" aria-label="Explore CatRoutine"><div aria-live="polite"><div class="panel" >
       <div class="portrait"></div>
@@ -119,43 +125,10 @@
     </div></div>
   <div class="options"><button aria-pressed="true">Feeding</button><button aria-pressed="false">Play</button><button aria-pressed="false">Grooming</button></div></section>
   </main>
-  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#packmylook"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/catroutine-privacy/">Privacy policy</a></footer>
+  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="packmylook/"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/catroutine-privacy/">Privacy policy</a></footer>
 
 </section>
-
-<section hidden id="packmylook" class="product packmylook" style="--picture:var(--photo-2)">
-
-<header>
-  <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
-  <nav><a class="all" href="#home">All apps</a><button data-open="about">About</button><button data-open="support">Support</button></nav>
-</header>
-  <main class="showcase">
-    <section class="copy">
-      <div class="identity"><span class="icon"><img src="assets/icon-packmylook.jpg" alt="" draggable="false"></span>PackMyLook</div>
-      <h2 class="page-title">Three days<br><em>in Paris.</em></h2>
-      <p>Plan a look for every day of your trip. Turn the outfits you choose into one packing list.</p>
-      <a class="pill" href="https://apps.apple.com/app/id6779996666">View on the App Store</a>
-    </section>
-    <section class="demo" aria-label="Explore PackMyLook"><div aria-live="polite"><div class="panel" >
-      <div class="portrait"><img src="assets/image-24.png" alt=""><img src="assets/image-25.png" alt=""><img src="assets/image-26.png" alt=""></div>
-      <div class="note"><strong>A café in Le Marais</strong><span>Friday</span></div>
-      <p>Orange dress, sunglasses and sandals</p>
-    </div><div class="panel" hidden>
-      <div class="portrait"><img src="assets/image-27.png" alt=""><img src="assets/image-28.png" alt=""><img src="assets/image-29.png" alt=""></div>
-      <div class="note"><strong>A stroll by the Seine</strong><span>Saturday</span></div>
-      <p>Shorts, a blouse and a day bag</p>
-    </div><div class="panel" hidden>
-      <div class="portrait"><img src="assets/image-24.png" alt=""><img src="assets/image-30.png" alt=""><img src="assets/image-31.png" alt=""></div>
-      <div class="note"><strong>Dinner in Montmartre</strong><span>Sunday</span></div>
-      <p>The same dress with a clutch and heels</p>
-    </div></div>
-  <div class="options"><button aria-pressed="true">Day 1</button><button aria-pressed="false">Day 2</button><button aria-pressed="false">Day 3</button></div></section>
-  </main>
-  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/packmylook-privacy/">Privacy policy</a></footer>
-
-</section>
-
-<section hidden id="routeshelf" class="product routeshelf" style="--picture:var(--photo-3)">
+<section hidden id="routeshelf" class="product routeshelf">
 
 <header>
   <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
@@ -166,7 +139,7 @@
       <div class="identity"><span class="icon"><img src="assets/icon-routeshelf.jpg" alt="" draggable="false"></span>RouteShelf</div>
       <h2 class="page-title">One trip,<br><em>many stops.</em></h2>
       <p>Keep favorite addresses together, put stops in order and open your route in Apple Maps, Google Maps or Yandex Maps.</p>
-      <a class="pill" href="https://apps.apple.com/app/id6804264664">View on the App Store</a>
+      <a class="pill" data-store="routeshelf" data-place="home" href="https://apps.apple.com/app/apple-store/id6804264664?pt=128484787&amp;ct=web-routeshelf&amp;mt=8">View on the App Store</a>
     </section>
     <section class="demo" aria-label="Explore RouteShelf"><div aria-live="polite"><div class="panel route" ><h2>Morning commute</h2>
         <ol><li>Home</li><li>Coffee shop</li><li>Office</li></ol>
@@ -177,11 +150,10 @@
         <button class="reverse">Reverse stops</button></div></div>
   <div class="options"><button aria-pressed="true">Morning</button><button aria-pressed="false">Errands</button><button aria-pressed="false">Weekend</button></div></section>
   </main>
-  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="#packmylook"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/routeshelf-privacy/">Privacy policy</a></footer>
+  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="packmylook/"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#currency-only"><img width="32" height="32" src="assets/icon-currency-only.jpg" alt="">Currency Only</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/routeshelf-privacy/">Privacy policy</a></footer>
 
 </section>
-
-<section hidden id="currency-only" class="product currency-only" style="--picture:var(--photo-4)">
+<section hidden id="currency-only" class="product currency-only">
 
 <header>
   <a class="signature" href="#home" aria-label="Needed It Myself — independent app studio. Maybe you need it too."></a>
@@ -192,7 +164,7 @@
       <div class="identity"><span class="icon"><img src="assets/icon-currency-only.jpg" alt="" draggable="false"></span>Currency Only</div>
       <h2 class="page-title">What will I<br><em>really pay?</em></h2>
       <p>Convert a price and include your card’s foreign transaction fee. Daily rates stay available offline.</p>
-      <a class="pill" href="https://apps.apple.com/app/id6758858956">View on the App Store</a>
+      <a class="pill" data-store="currency-only" data-place="home" href="https://apps.apple.com/app/apple-store/id6758858956?pt=128484787&amp;ct=web-currency-only&amp;mt=8">View on the App Store</a>
     </section>
     <section class="calculator" aria-label="Example currency conversion">
     <h2>Card fee calculator</h2>
@@ -203,16 +175,41 @@
     <div class="total">Total in US dollars<output id="result" for="amount fee">$113.30</output></div>
     <small>Example rate · €1 = $1.10</small></section>
   </main>
-  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="#packmylook"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/currency-only/privacy-policy.html">Privacy policy</a></footer>
+  <footer><nav aria-label="More apps"><a href="#dogroutine"><img width="32" height="32" src="assets/icon-dogroutine.jpg" alt="">DogRoutine</a><a href="#catroutine"><img width="32" height="32" src="assets/icon-catroutine.jpg" alt="">CatRoutine</a><a href="packmylook/"><img width="32" height="32" src="assets/icon-packmylook.jpg" alt="">PackMyLook</a><a href="#routeshelf"><img width="32" height="32" src="assets/icon-routeshelf.jpg" alt="">RouteShelf</a></nav><a target="_blank" rel="noopener" href="https://onurappdev.github.io/currency-only/privacy-policy.html">Privacy policy</a></footer>
 
 </section>
-<dialog id="about"><button class="close" aria-label="Close">×</button>
-  <h2>Hi, I’m Onur.</h2><p>I’m an independent iOS developer in Istanbul. I make small apps for the little things I’d like to remember, from my cat’s next meal to the stops on a weekend drive.</p><a class="pill" href="#home">Explore all apps</a></dialog>
-<dialog id="support"><button class="close" aria-label="Close">×</button><h2>How can I help?</h2>
-  <p>Send me the app name, your iPhone model and a short description of what happened. Ideas and feedback are welcome, too.</p>
-  <a class="pill" href="mailto:onur.appdev@gmail.com">onur.appdev@gmail.com</a></dialog>
+<dialog id="about" aria-labelledby="about-title">
+  <div class="about-bar"><span class="signature" aria-hidden="true"></span>
+    <button type="button" class="close" aria-label="Close">×</button>
+  </div>
+  <div class="about-letter" tabindex="0" role="region" aria-label="About Needed It Myself">
+    <h2 id="about-title">Hi, I’m <em>Onur.</em></h2>
+    <p>I’m an independent app developer based in Istanbul.</p>
+    <p>I’ve always been curious about the little things we quietly learn to live with. The reminders we set over and over again. The notes we keep because we’re afraid we’ll forget something. The small routines that take a little more effort than they should.</p>
+    <p>Somewhere along the way, we stop questioning them.</p>
+    <p class="about-thought"><em>I like questioning them.</em></p>
+    <p>That’s how Needed It Myself began. With a few things I wished were easier and the curiosity to see if I could make them so.</p>
+    <p>But there’s a limit to what I can discover in my own everyday life. Yours is probably quite different from mine.</p>
+    <p>And that’s what makes it interesting.</p>
+    <div class="about-invite">
+      <h3>What’s something you wish was a little easier?</h3>
+      <p>You don’t need to have an app idea. Just tell me about the problem.</p>
+      <a href="mailto:onur.appdev@gmail.com?subject=My%20story%20%E2%80%93%20Needed%20It%20Myself">Tell me your story <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</dialog>
+<dialog id="support" aria-labelledby="support-title"><button type="button" class="close" aria-label="Close">×</button>
+  <div class="support-label"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 6.5 9 7 9-7"/></svg>Support</div>
+  <h2 id="support-title">How can I <em>help?</em></h2>
+  <p>Have a question or an idea for an app? I’d love to hear from you.</p>
+  <p>If something went wrong, tell me which app you’re using, your device model and what happened.</p>
+  <a class="support-mail" href="mailto:onur.appdev@gmail.com?subject=Needed%20It%20Myself%20%E2%80%93%20Support">Get in touch <span aria-hidden="true">↗</span></a>
+  <div class="support-address"><span id="support-email">onur.appdev@gmail.com</span><button type="button" aria-label="Copy email address" hidden>Copy</button></div>
+  <div class="support-status" role="status"></div>
+  <a class="support-faq" href="privacy/">Website privacy <span aria-hidden="true">→</span></a>
+  </dialog>
 
-<script src="main.js"></script>
+<script src="page.js"></script><script defer src="main.js?v=cadf745afa73"></script>
 <!-- Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
